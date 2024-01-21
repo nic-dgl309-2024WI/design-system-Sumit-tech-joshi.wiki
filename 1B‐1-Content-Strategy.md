@@ -55,7 +55,7 @@ Information:
 
  
 ## Home Page:
-* Welcome Message* 
+* Welcome Message
 * Seasonal Closure Information
 * Featured Plants Section
 * Gift Certificate Promotion
