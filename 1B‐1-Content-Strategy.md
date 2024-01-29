@@ -55,12 +55,15 @@ Information:
 
  
 ## Home Page:
-* Welcome Message
-* Seasonal Closure Information
+* Nursery Showcase:- Website introduction
 * Featured Plants Section
-* Gift Certificate Promotion
-* Social Media Feed
+* Resources
+* Product List
 * Call to Actions (Explore, Gift, Connect, Learn)
+* Gift Certificate Promotion
+* Learn and Grow:- Learning platform material 
+
+
 
 
 
