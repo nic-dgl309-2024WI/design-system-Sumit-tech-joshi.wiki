@@ -1,41 +1,36 @@
 ## # Outback Nursery Site Redesign
 
 ## Business goals
-* Provide a seamless online experience for customers.
-* Increase sales of gift certificates during the winter closure.
-* Promote engagement on social media platforms.
+* Make an online presence.
 * Educate customers about the variety of products available.
-* Enhance communication with customers through an FAQ section.
+* Promote engagement on social media platforms.
+* Increase customer engagement and generate leads.
+
 
 ## User personas
-**Nature Enthusiast**
-Information:
-* Name: Alex Green
-* Age: 32
-* Occupation: Environmental Consultant
-* Interests: Gardening, Sustainable Living
+### Alex
+Alex is gardening enthusiast looking for unique and hard-to-find plants for his home garden, He seeks advice on plant care and landscaping.
 
-**Gift Shopper**
-Information:
-* Name: Emily Thompson
-* Age: 45
-* Occupation: Marketing Manager
-* Interests: Gift Shopping, Home Decor
+### Sam
+Sam is a landscape designer focused on creating eco-friendly outdoor spaces, He needs a reliable source for a variety of native and drought-resistant plants.
 
-**Social Media Enthusiast**
-Information:
-* Name: Chris Instagrammer
-* Age: 28
-* Occupation: Social Media Influencer
-* Interests: Garden Aesthetics, Photography
+### Mia
+Mia is a student researching local flora for a school project, She requires detailed information about native plant species in the Outback region.
+
+
 
 ## Need statements
-* Alex needs a user-friendly website to explore a diverse range of plants and get gardening tips.
-* Emily is looking for a convenient way to purchase gift certificates during the nursery's winter closure.
-* Chris wants regular updates and visually appealing content for sharing on social media.
+* Alex, a gardening enthusiast, needs a way to obtain expert advice on plant care so that he can discover and purchase unique plants for her home garden while. 
+* Sam, a landscape designer, needs a way to find a diverse range of native and drought-resistant plants so that he can incorporate them into eco-friendly outdoor designs.
+* Mia, a student, needs a way to find online resource to learn about native plant species in the Outback region so that she can make her school project.
 
 
-**Call to actions**
+## Call to actions
+* Establish Online Presence: Discover Our Roots, Watch our Customer Tales, Join Our Green Community
+* Market Expansion to Increase Sales: Transform Your Garden Dreams
+* Customer Engagement and Education: Your Garden, Your Questions 
+* Promote Sales and Awareness for Products: From Seeds to Serenity
+
 * Explore Our Plant Collection - For Nature Enthusiast
 * Gift the Greenery - Purchase Gift Certificates Now
 * Connect with Nature - Follow Us on Facebook and Instagram
@@ -44,13 +39,14 @@ Information:
 ## Content outline
 ## Universal content
 ### Header:
-* Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
+* Logo and Navigation Links
 * Facebook and Instagram Icons
 * Seasonal Closure Notice
 
 ### Footer:
-* Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
-* About Us
+* Logo
+* Links
+* Socials icons
 * Copyright Information
 
  
