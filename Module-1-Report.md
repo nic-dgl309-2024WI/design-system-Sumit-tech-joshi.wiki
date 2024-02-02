@@ -64,6 +64,25 @@
 
 
 
+## Reflection
+### What did you learn?
+
+Learned about how to create initial building blocks for the site. Understood the importance of constructing a strong and meaningful structure for the product, as it plays a crucial role in achieving customer success. Also, learned how content strategy directly impacts the business. In this phase, we decide what content to show to customers. Alongside, the site map ensures a logical connection between website elements. It ensures that customers have a smooth experience and aren't confused while navigating through the website. The goal is to help them achieve their desired results with minimal steps.
+
+
+### What would you do differently?
+I've learned the significance of creating a precise content strategy and site map for a website. In the future, I'll ensure to first list down all product requirements and business goals. Based on that, I'll craft a content strategy that fulfills all requirements and communicates what the website has to offer directly and in the simplest form to clients or customers. Prior to constructing the site map, I'll make sure that customers can access all services within the fewest clicks possible.
+
+
+### Was anything unclear in the instructions?
+I face challenges in developing the content strategy, and while the instructions were clear, having actual data in the demo provided in the wiki would have been immensely helpful. In the site map example, having a proper demonstration helped a lot  for making a sitemap for outbreak nursery.
+
+### Did anything really ‘click’ for you in this part of your project?
+I have come to realize the challenges involved in creating a proper content strategy and site map. However, by approaching each step meticulously and considering the needs of the product, it is possible to achieve a well-structured website. Additionally, the feedback provided on the assignment has been immensely helpful in refining and improving this aspect of the project. I am grateful for the guidance and assistance in enhancing my understanding and skills.
+
+
+### How are you feeling about your project overall? Any concerns?
+I have a programming background, But never did 
 
 
 
