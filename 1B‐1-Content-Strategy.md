@@ -50,14 +50,53 @@ Mia is a student researching local flora for a school project, She requires deta
 * Copyright Information
 
  
-## Home Page:
-* Nursery Showcase:- Website introduction
-* Featured Plants Section
-* Resources
-* Product List
-* Call to Actions (Explore, Gift, Connect, Learn)
-* Gift Certificate Promotion
-* Learn and Grow:- Learning platform material 
+## Home Page: 
+* Into to website
+* Mission Statement
+* Seasonal Closure Notice
+* Product List Section
+* Services section
+* Resouces section
+* About us section
+* Contact us Section
+
+## Product Page.
+* Overview Hero section
+* Filters
+* Category.
+* Plant carousel: - With plant information plant image and price detail.
+* View description CTA: Details Matter: View Full Product Descriptions!
+
+
+## Services
+* Offering List section
+* Gift certificate
+* Plant installation service instructions
+* Plant Consultancy service
+
+## Resources
+* Pollination tips section
+* Annett’s favourite trees
+* Gardening Tips
+* FAQ
+* Newsletter
+
+## About US
+* Oue team
+* Work experience.
+* Testimonials
+
+
+## Contact US
+* Contact Information
+* Hours of operation
+* Contact form
+* Map
+
+
+
+
+
 
 
 
