@@ -3,8 +3,13 @@
 ## Tasks
 
 * Developer Page
+Crafting precise commit messages, integrating personalized content into HTML, optimizing web image file sizes, grasping the fundamentals of web hosting through cPanel, and effectively choosing and showcasing professional images are all essential skills covered in the developers' page task.
+
 * Content Strategy
+In the content strategy task, we focused on devising a comprehensive content strategy aligned with the website's objectives and goals. This involved the creation of personas to understand typical customers and users better. Additionally, we explored the art of crafting effective calls to action (CTAs) and developed meticulous page-by-page content outlines. Leveraging the GitHub Wiki, we learned to create an efficient document structure.
+
 * Sitemap
+In the sitemap task, we learned how to show all the pages of a website and their relationships. We figured out how to plan and show the structure and different parts of each page. We also practiced making short notes explaining what each page or section is about. Plus, we gained skills in using digital tools to create these visual sitemaps.
 
 ## Feedback
 
@@ -82,8 +87,7 @@ I have come to realize the challenges involved in creating a proper content stra
 
 
 ### How are you feeling about your project overall? Any concerns?
-I have a programming background, But never did 
-
+Coming from a programming background, I've never delved into the initial design aspects like creating a site map and content strategy. This step has provided me with valuable insights into the foundational elements of website creation. I believe this knowledge will serve as a solid foundation, and I look forward to learning more throughout this process, adding valuable skills to my bucket.
 
 
 
